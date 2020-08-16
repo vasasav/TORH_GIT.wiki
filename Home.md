@@ -4,6 +4,8 @@ This package provides python tools and bindings to work with toroidal harmonics
 
 ## Introduction
 
+`hi` not hi
+
 TORH is a part of the larger research programme aimed at creating software to study electromagnetic non-radiating configurations and Flying Doughnut pulses (Nature Mater. 15, 263 (2016) or https://rdcu.be/6I2l). In particular, one of the aims of the programme is to identify geometries (e.g. of dielectric and plasmonic particles) which could support strong non-radiating configurations. Current understanding of non-radiating configurations suggests that geometries that support them could often have toroidal shape. In search for these geometries it is therefore beneficial to work in toroidal coordinates (https://en.wikipedia.org/wiki/Toroidal_coordinates).
 
 Unfortunately the numerical eco-system for working with toroidal coordinates is quite underdeveloped. The aim of TORH is therefore to provide tools, mostly in Python, for functional analysis in toroidal coordinates. This includes the effective numerical implementation of decompositions of scalar and vector fields into the so-called TORoidal Harmonics (TORH).
